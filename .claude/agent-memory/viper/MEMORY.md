@@ -11,3 +11,4 @@
 - [Config-load hazard + process per window](project_config_load_hazard.md) — windows re-run the config on the GUI thread; load reads only wezterm.lua; ALT+N = new process.
 - [Inline-code sky blue](project_inline_code_blue.md) — Claude inline code = WezTerm bright blue #9EDBFF via dark-ansi; he likes it, keep slot 12.
 - [Looks method](reference_looks_method.md) — glyph names via ls-fonts --text (strip NULs); colors = widest CIEDE2000 gap in a themed band, contrast vs #2c2c2a ≥ 4.0.
+- [Commit all in Wezterm](feedback_commit_all.md) — stray uncommitted hunks in wezterm.lua get committed too, as own units; partial staging via hash-object.
